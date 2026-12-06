@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#040815">
 <title>Illinois Prime Transport LLC | Transporte Blindado y Flota Ejecutiva</title>
-<meta name="description" content="Transporte ejecutivo blindado, vans VIP, minibuses y autobuses corporativos en Illinois. Flota 2025–2026 con branding, escolta y monitoreo 24/7.">
+<meta name="description" content="Transporte ejecutivo blindado, vans VIP, minibuses y autobuses corporativos en Illinois.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpolygon points='24,2 44,13 44,35 24,46 4,35 4,13' fill='%23040815' stroke='%23c9a227' stroke-width='2.5'/%3E%3Ctext x='24' y='32' text-anchor='middle' font-family='Arial' font-weight='900' font-size='18' fill='%23e2c14a'%3EIP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root{--n:#040815;--n2:#0a1628;--n3:#12213e;--g:#c9a227;--gl:#e2c14a;--gd:#7a5f10;--light:#f7f9fc;--gray:#5c667a;--r:22px;--tr:.38s cubic-bezier(.2,.8,.2,1);--shadow:0 20px 60px rgba(4,8,21,.14);--gold-glow:0 0 36px rgba(201,162,39,.35)}
+:root{--n:#040815;--n2:#0a1628;--n3:#12213e;--g:#c9a227;--gl:#e2c14a;--gd:#7a5f10;--light:#f7f9fc;--gray:#5c667a;--r:22px;--tr:.38s cubic-bezier(.2,.8,.2,1);--shadow:0 20px 60px rgba(4,8,21,.14)}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Inter',sans-serif;color:var(--n);background:#fff;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -49,72 +50,166 @@ header.scrolled{background:rgba(4,8,21,.94);padding:13px 0;box-shadow:0 12px 40p
 .hamburger{display:none;flex-direction:column;gap:6px;background:none;border:none;cursor:pointer;padding:6px}
 .hamburger span{width:28px;height:3px;background:#fff;border-radius:3px;transition:var(--tr)}
 
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(circle at 80% 25%,#102242 0%,#040815 62%);padding:132px 0 84px}
-#heroCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+/* ============ HERO CON TARJETA 3D ============ */
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 80% 25%, #102242 0%, #040815 62%),
+    radial-gradient(circle at 15% 80%, rgba(201,162,39,.08), transparent 45%);
+  padding:132px 0 84px;
+}
 .hero-vignette{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 28% 48%,rgba(4,8,21,.92) 0%,rgba(4,8,21,.56) 45%,rgba(4,8,21,.22) 100%)}
 .hero .container{position:relative;z-index:2}
-.hero-content{max-width:700px}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.hero-content{max-width:640px}
 .hero-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.42);color:var(--gl);padding:10px 22px;border-radius:60px;font-size:.7rem;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;margin-bottom:28px;backdrop-filter:blur(10px);font-family:'Montserrat',sans-serif}
 .hero-badge::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gl);box-shadow:0 0 14px var(--gl);animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
-.hero h1{color:#fff;font-size:clamp(2.8rem,6vw,5.1rem);font-weight:900;margin-bottom:24px;letter-spacing:-2.4px;text-shadow:0 12px 50px rgba(0,0,0,.75);line-height:.96}
+.hero h1{color:#fff;font-size:clamp(2.6rem,5.4vw,4.6rem);font-weight:900;margin-bottom:24px;letter-spacing:-2.4px;text-shadow:0 12px 50px rgba(0,0,0,.75);line-height:.96}
 .hero h1 span{background:linear-gradient(135deg,#f7e388 0%,var(--gl) 45%,var(--g) 75%,var(--gd) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 28px rgba(201,162,39,.45))}
-.hero-sub{color:rgba(255,255,255,.8);font-size:1.12rem;margin-bottom:38px;max-width:590px;line-height:1.72}
-.hero-btns{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:56px}
-.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(130px,1fr));gap:28px;max-width:620px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
-.stat h3{color:var(--gl);font-family:'Montserrat',sans-serif;font-size:2.45rem;font-weight:900;line-height:1;letter-spacing:-1px;text-shadow:0 0 32px rgba(201,162,39,.42)}
-.stat p{color:rgba(255,255,255,.64);font-size:.74rem;margin-top:8px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600}
+.hero-sub{color:rgba(255,255,255,.8);font-size:1.08rem;margin-bottom:34px;max-width:540px;line-height:1.72}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(120px,1fr));gap:24px;max-width:540px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.stat h3{color:var(--gl);font-family:'Montserrat',sans-serif;font-size:2.2rem;font-weight:900;line-height:1;letter-spacing:-1px;text-shadow:0 0 32px rgba(201,162,39,.42)}
+.stat p{color:rgba(255,255,255,.64);font-size:.72rem;margin-top:8px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600}
 
-.trust-bar{background:#fff;padding:34px 0;border-bottom:1px solid rgba(4,8,21,.08)}
-.trust-inner{display:flex;align-items:center;justify-content:center;gap:44px;flex-wrap:wrap}
-.trust-label{font-size:.7rem;font-weight:800;letter-spacing:3.6px;text-transform:uppercase;color:var(--gray);font-family:'Montserrat',sans-serif}
-.trust-item{font-family:'Montserrat',sans-serif;font-weight:800;font-size:.92rem;color:var(--n);opacity:.68;letter-spacing:.3px}
+/* ============ TARJETA 3D EN HERO ============ */
+.hero-showcase{
+  display:flex;
+  justify-content:center;
+  perspective:1400px;
+}
+.ip-card-3d{
+  position:relative;
+  width:100%;
+  max-width:420px;
+  border-radius:24px;
+  background:linear-gradient(160deg, #101d36 0%, #060b16 65%, #04070f 100%);
+  border:1px solid rgba(226,193,74,.35);
+  padding:18px;
+  transform-style:preserve-3d;
+  will-change:transform;
+  transition:transform .18s cubic-bezier(.22,1,.36,1),
+             box-shadow .35s ease,
+             border-color .35s ease;
+  box-shadow:
+    0 28px 60px rgba(0,0,0,.8),
+    0 0 0 1px rgba(255,255,255,.04) inset;
+}
+.ip-card-3d.is-active{
+  border-color:rgba(244,220,120,.85);
+  box-shadow:
+    0 38px 75px rgba(0,0,0,.9),
+    0 0 35px rgba(212,175,55,.22);
+}
+.ip-shine{
+  position:absolute;
+  inset:0;
+  border-radius:24px;
+  pointer-events:none;
+  background:radial-gradient(
+    420px circle at var(--mx,50%) var(--my,20%),
+    rgba(244,220,120,.14),
+    transparent 65%
+  );
+  opacity:0;
+  transition:opacity .25s ease;
+  z-index:5;
+}
+.ip-card-3d.is-active .ip-shine{opacity:1}
 
+.ip-photo-frame{
+  position:relative;
+  height:235px;
+  border-radius:16px;
+  overflow:hidden;
+  background:#050a14;
+  border:1px solid rgba(226,193,74,.28);
+  transform:translateZ(28px);
+  box-shadow:0 16px 32px rgba(0,0,0,.65);
+}
+.ip-photo-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 55%;
+  display:block;
+  filter:contrast(1.12) brightness(.92) saturate(.95);
+  transition:transform .35s ease, filter .35s ease;
+}
+.ip-card-3d.is-active .ip-photo-frame img{
+  transform:scale(1.04);
+  filter:contrast(1.16) brightness(.98) saturate(1.02);
+}
+.ip-photo-frame::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(4,8,18,.25) 0%,rgba(4,8,18,.08) 45%,rgba(4,8,18,.78) 100%);
+  pointer-events:none;
+}
+.ip-badge{
+  position:absolute;
+  top:12px;
+  right:12px;
+  z-index:3;
+  background:linear-gradient(135deg, #f5df82, #c89f24);
+  color:#050914;
+  font-family:'Montserrat',sans-serif;
+  font-weight:900;
+  font-size:.68rem;
+  letter-spacing:.8px;
+  padding:5px 11px;
+  border-radius:999px;
+  box-shadow:0 6px 16px rgba(0,0,0,.45);
+}
+.ip-logo-tag{
+  position:absolute;
+  bottom:12px;
+  left:12px;
+  z-index:3;
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  background:rgba(5,10,22,.88);
+  border:1.5px solid #e2c14a;
+  color:#f4dc78;
+  font-family:'Montserrat',sans-serif;
+  font-weight:900;
+  font-size:.88rem;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 8px 18px rgba(0,0,0,.7);
+}
+.ip-info{padding:20px 6px 4px;transform:translateZ(18px)}
+.ip-category{display:block;font-family:'Montserrat',sans-serif;font-size:.68rem;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:#e2c14a;margin-bottom:6px}
+.ip-title{font-family:'Montserrat',sans-serif;font-size:1.28rem;font-weight:900;color:#fff;margin-bottom:8px}
+.ip-desc{font-size:.86rem;line-height:1.55;color:rgba(255,255,255,.76);margin-bottom:16px}
+.ip-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.ip-pills span{font-size:.72rem;font-weight:600;color:#f4dc78;background:rgba(226,193,74,.08);border:1px solid rgba(226,193,74,.25);padding:5px 11px;border-radius:999px}
+.ip-cta{display:flex;align-items:center;justify-content:center;width:100%;padding:13px 18px;border-radius:999px;background:linear-gradient(135deg, #f5df82, #c89f24);color:#050914;font-family:'Montserrat',sans-serif;font-weight:800;font-size:.84rem;text-decoration:none;transform:translateZ(24px);transition:transform .2s ease, box-shadow .2s ease}
+.ip-cta:hover{transform:translateZ(28px) translateY(-1px);box-shadow:0 12px 24px rgba(200,159,36,.4)}
+
+/* ============ SECCIONES ============ */
 section{padding:118px 0}
 .section-header{text-align:center;max-width:780px;margin:0 auto 64px}
 .section-tag{display:inline-block;color:var(--g);font-weight:800;font-size:.73rem;letter-spacing:3.8px;text-transform:uppercase;font-family:'Montserrat',sans-serif;padding-bottom:9px;border-bottom:2px solid var(--g);margin-bottom:20px}
 .section-header h2{font-size:clamp(2.1rem,4.3vw,3.3rem);margin-bottom:18px;letter-spacing:-1.4px}
 .section-header p{color:var(--gray);font-size:1.05rem;line-height:1.7}
 
-.catalog{background:linear-gradient(180deg,#02040a 0%,var(--n2) 100%);color:#fff;position:relative;overflow:hidden;padding:120px 0}
-.catalog::before{content:'';position:absolute;top:-380px;right:-380px;width:780px;height:780px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.14),transparent 65%);pointer-events:none}
-.catalog .section-header h2{color:#fff}
-.catalog .section-header p{color:rgba(255,255,255,.72)}
-.filter-bar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:36px;position:relative;z-index:2}
-.filter-btn{padding:9px 20px;border-radius:40px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.78);font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.6px;cursor:pointer;transition:var(--tr)}
-.filter-btn:hover{border-color:var(--gl);color:#fff}
-.filter-btn.active{background:linear-gradient(135deg,var(--gl),var(--g));color:var(--n);border-color:transparent;box-shadow:0 8px 24px rgba(201,162,39,.35)}
-.catalog-track{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 32px 44px;scrollbar-width:thin;scrollbar-color:var(--g) rgba(255,255,255,.06);scroll-behavior:smooth;position:relative;z-index:2}
-.catalog-track::-webkit-scrollbar{height:8px}
-.catalog-track::-webkit-scrollbar-track{background:rgba(255,255,255,.04);border-radius:4px;margin:0 32px}
-.catalog-track::-webkit-scrollbar-thumb{background:linear-gradient(90deg,var(--g),var(--gl));border-radius:4px}
-.catalog-card{flex:0 0 390px;scroll-snap-align:center;background:linear-gradient(180deg,rgba(255,255,255,.075) 0%,rgba(255,255,255,.02) 100%);border:1px solid rgba(255,255,255,.12);border-radius:24px;overflow:hidden;transition:var(--tr);display:flex;flex-direction:column;position:relative}
-.catalog-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gl),var(--g),transparent);opacity:0;transition:opacity .35s}
-.catalog-card:hover{transform:translateY(-10px);border-color:rgba(201,162,39,.62);box-shadow:0 36px 75px rgba(0,0,0,.65),0 0 0 1px rgba(201,162,39,.25),var(--gold-glow)}
-.catalog-card:hover::before{opacity:1}
-.vehicle-visual{position:relative;height:240px;background:radial-gradient(ellipse at 50% 90%,rgba(201,162,39,.2),transparent 62%),linear-gradient(180deg,#0e1d36,#050c18);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.vehicle-visual::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(201,162,39,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(201,162,39,.045) 1px,transparent 1px);background-size:46px 46px;opacity:.65}
-.vehicle-visual svg{width:90%;height:auto;position:relative;z-index:1;filter:drop-shadow(0 22px 36px rgba(0,0,0,.65));transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.catalog-card:hover .vehicle-visual svg{transform:scale(1.06) translateY(-5px)}
-.catalog-badge{position:absolute;top:18px;right:18px;z-index:3;background:linear-gradient(135deg,#f4dc78,var(--g) 62%,var(--gd));color:var(--n);padding:6px 14px;border-radius:24px;font-size:.7rem;font-weight:900;font-family:'Montserrat',sans-serif;letter-spacing:.5px;box-shadow:0 6px 20px rgba(201,162,39,.5)}
-.catalog-info{padding:26px 28px 28px;flex:1;display:flex;flex-direction:column}
-.catalog-cat{font-size:.68rem;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;color:var(--gl);margin-bottom:8px;font-family:'Montserrat',sans-serif}
-.catalog-info h3{color:#fff;font-size:1.3rem;margin-bottom:12px;letter-spacing:-.4px}
-.catalog-models{font-size:.82rem;color:rgba(255,255,255,.62);margin-bottom:18px;line-height:1.58;font-style:italic}
-.catalog-specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.catalog-spec{padding:5px 13px;border-radius:20px;background:rgba(201,162,39,.11);border:1px solid rgba(201,162,39,.34);font-size:.71rem;font-weight:700;color:var(--gl);letter-spacing:.3px}
-.catalog-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;padding:12px 22px;border-radius:60px;background:linear-gradient(135deg,#f4dc78,var(--g) 62%,var(--gd));color:var(--n);font-size:.82rem;font-weight:800;font-family:'Montserrat',sans-serif;transition:var(--tr)}
-.catalog-cta:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,39,.52)}
-.catalog-nav{display:flex;gap:14px;justify-content:center;margin-top:16px;position:relative;z-index:2}
-.catalog-nav button{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.06);border:1.5px solid rgba(201,162,39,.42);color:var(--gl);font-size:1.3rem;cursor:pointer;transition:var(--tr);display:flex;align-items:center;justify-content:center}
-.catalog-nav button:hover:not(:disabled){background:var(--g);color:var(--n);border-color:var(--g);transform:scale(1.08)}
-.catalog-nav button:disabled{opacity:.25;cursor:not-allowed}
-
-/* ============================================================
-   FLOTA CON IMÁGENES REALES — VERSIÓN CORREGIDA
-   La imagen se ve por defecto (opacity: 1). El fallback SVG
-   se muestra solo si la imagen falla (onerror).
-   ============================================================ */
+/* ============ FLOTA ============ */
 .fleet-section{background:linear-gradient(180deg,#02040a 0%,#0a1628 100%);padding:110px 0;position:relative;overflow:hidden}
 .fleet-section::before{content:'';position:absolute;top:-360px;right:-360px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.13),transparent 65%);pointer-events:none}
 .fleet-section .container{position:relative;z-index:2}
@@ -127,29 +222,17 @@ section{padding:118px 0}
 .fleet-card:hover{transform:translateY(-10px);border-color:rgba(201,162,39,.62);box-shadow:0 36px 75px rgba(0,0,0,.65),0 0 0 1px rgba(201,162,39,.25),0 0 36px rgba(201,162,39,.35)}
 .fleet-card:hover::before{opacity:1}
 
-.fleet-media{position:relative;aspect-ratio:4/3;background:#0a1628;overflow:hidden}
-.fleet-media img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-  transition:transform .55s cubic-bezier(.2,.8,.2,1);
-}
+.fleet-media{position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,#0e1d36,#050c18);overflow:hidden}
+.fleet-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
 .fleet-card:hover .fleet-media img{transform:scale(1.06)}
-
-/* Fallback SVG: solo visible si la imagen falla */
-.fleet-media .fleet-fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:12px;background:radial-gradient(ellipse at 50% 80%,rgba(201,162,39,.15),transparent 60%),linear-gradient(180deg,#0e1d36,#050c18);color:rgba(226,193,74,.75);z-index:1;padding:20px;text-align:center}
-.fleet-media .fleet-fallback svg{width:64px;height:64px;stroke:currentColor;fill:none;stroke-width:1.5;opacity:.85}
-.fleet-media .fleet-fallback p{font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55);margin:0}
-.fleet-media.is-error img{display:none}
-.fleet-media.is-error .fleet-fallback{display:flex}
 
 .fleet-badge{position:absolute;top:16px;right:16px;z-index:5;background:linear-gradient(135deg,#f4dc78,#c9a227 62%,#7a5f10);color:#040815;padding:6px 14px;border-radius:24px;font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:900;letter-spacing:.5px;box-shadow:0 6px 20px rgba(201,162,39,.5)}
 .fleet-chip{position:absolute;left:16px;bottom:14px;z-index:5;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:20px;background:rgba(4,8,21,.72);border:1px solid rgba(201,162,39,.42);backdrop-filter:blur(10px);color:#e2c14a;font-family:'Montserrat',sans-serif;font-size:.68rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
 .fleet-chip svg{width:12px;height:12px;stroke:#e2c14a;fill:none;stroke-width:2.4}
 
-.fleet-body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
-.fleet-body h3{font-family:'Montserrat',sans-serif;font-size:1.22rem;font-weight:900;letter-spacing:-.4px;color:#fff;margin:0 0 10px}
+.fleet-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.fleet-body h3{font-family:'Montserrat',sans-serif;font-size:1.22rem;font-weight:900;letter-spacing:-.4px;color:#fff;margin:0 0 8px}
+.fleet-profile{font-size:.78rem;color:var(--gl);font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px;font-family:'Montserrat',sans-serif}
 .fleet-body p{margin:0 0 18px;font-size:.9rem;color:rgba(255,255,255,.68);line-height:1.62}
 .fleet-specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .fleet-spec{padding:5px 12px;border-radius:20px;background:rgba(201,162,39,.11);border:1px solid rgba(201,162,39,.34);color:#e2c14a;font-size:.7rem;font-weight:700;letter-spacing:.3px}
@@ -158,62 +241,8 @@ section{padding:118px 0}
 .fleet-cta svg{width:14px;height:14px;stroke:#040815;fill:none;stroke-width:2.4;transition:transform .3s ease}
 .fleet-cta:hover svg{transform:translateX(3px)}
 
-.services{background:var(--light)}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:30px}
-.service-card{background:#fff;border-radius:var(--r);padding:40px 34px;box-shadow:0 10px 36px rgba(4,8,21,.07);border-top:4px solid transparent;transition:var(--tr);position:relative;overflow:hidden}
-.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gl),var(--g));transform:scaleX(0);transform-origin:left;transition:transform .45s}
-.service-card:hover::before{transform:scaleX(1)}
-.service-card:hover{transform:translateY(-8px);box-shadow:0 26px 56px rgba(4,8,21,.15)}
-.service-icon{width:70px;height:70px;border-radius:18px;background:linear-gradient(135deg,var(--n),var(--n3));display:flex;align-items:center;justify-content:center;margin-bottom:24px;box-shadow:0 12px 26px rgba(4,8,21,.22)}
-.service-icon svg{width:34px;height:34px;stroke:var(--gl);fill:none;stroke-width:1.9}
-.service-card h3{font-size:1.25rem;margin-bottom:12px}
-.service-card p{color:var(--gray);font-size:.94rem;margin-bottom:20px;line-height:1.68}
-.service-card ul li{color:var(--n);font-size:.89rem;padding-left:26px;position:relative;margin-bottom:10px;font-weight:500}
-.service-card ul li::before{content:'✓';position:absolute;left:0;color:var(--g);font-weight:900;font-size:1rem}
-
-.contracts{background:linear-gradient(180deg,var(--light) 0%,#e5ebf2 100%)}
-.contracts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;align-items:stretch}
-.contract-card{background:#fff;border-radius:var(--r);padding:40px 34px;box-shadow:var(--shadow);transition:var(--tr);border-top:4px solid transparent;display:flex;flex-direction:column}
-.contract-card:hover{transform:translateY(-10px);border-top-color:var(--g)}
-.contract-card.featured{background:linear-gradient(180deg,var(--n) 0%,var(--n3) 100%);color:#fff;box-shadow:0 32px 70px rgba(4,8,21,.32);border-top-color:var(--gl)}
-.contract-card.featured h3{color:#fff}
-.contract-card.featured>p{color:rgba(255,255,255,.72);border-bottom-color:rgba(255,255,255,.15)}
-.contract-card.featured ul li{color:rgba(255,255,255,.9)}
-.plan-tag{display:inline-block;padding:6px 15px;border-radius:24px;background:rgba(201,162,39,.14);color:var(--gd);font-size:.7rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;font-family:'Montserrat',sans-serif;width:fit-content}
-.contract-card.featured .plan-tag{background:linear-gradient(135deg,#f4dc78,var(--g));color:var(--n)}
-.contract-card h3{font-size:1.35rem;margin-bottom:10px}
-.contract-card>p{color:var(--gray);font-size:.91rem;margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid rgba(4,8,21,.08);line-height:1.62}
-.price{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.85rem;color:var(--n);letter-spacing:-1px}
-.contract-card.featured .price{color:var(--gl)}
-.price small{font-size:.8rem;font-weight:600;color:var(--gray);letter-spacing:0}
-.contract-card.featured .price small{color:rgba(255,255,255,.65)}
-.contract-card ul{flex:1;margin:24px 0 28px}
-.contract-card ul li{color:var(--n);font-size:.9rem;padding-left:26px;position:relative;margin-bottom:11px;font-weight:500}
-.contract-card ul li::before{content:'✓';position:absolute;left:0;color:var(--g);font-weight:900;font-size:1rem}
-.contract-card .btn{width:100%}
-
-.testimonials{background:linear-gradient(180deg,#fff,var(--light))}
-.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
-.testimonial{background:#fff;border-radius:var(--r);padding:36px 32px;box-shadow:0 14px 40px rgba(4,8,21,.08);position:relative;border:1px solid rgba(4,8,21,.05)}
-.testimonial::before{content:'"';position:absolute;top:8px;right:26px;font-family:Georgia,serif;font-size:5rem;line-height:1;color:rgba(201,162,39,.18);font-weight:900}
-.testimonial blockquote{font-size:.98rem;line-height:1.72;color:var(--n);margin-bottom:22px;font-style:italic}
-.testimonial-author{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid rgba(4,8,21,.07)}
-.author-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--n),var(--n3));display:flex;align-items:center;justify-content:center;color:var(--gl);font-family:'Montserrat',sans-serif;font-weight:900;font-size:1rem;flex-shrink:0}
-.author-info strong{display:block;font-size:.92rem;font-family:'Montserrat',sans-serif;font-weight:800}
-.author-info span{font-size:.78rem;color:var(--gray)}
-
-.faq{background:var(--light)}
-.faq-list{max-width:820px;margin:0 auto;display:grid;gap:14px}
-.faq-item{background:#fff;border-radius:16px;border:1px solid rgba(4,8,21,.08);overflow:hidden;transition:var(--tr)}
-.faq-item[open]{border-color:rgba(201,162,39,.4);box-shadow:0 12px 32px rgba(4,8,21,.08)}
-.faq-item summary{padding:22px 28px;cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:800;font-size:1rem;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;transition:color .25s}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:'+';font-size:1.6rem;color:var(--g);font-weight:400;line-height:1;transition:transform .3s}
-.faq-item[open] summary::after{transform:rotate(45deg)}
-.faq-item summary:hover{color:var(--gd)}
-.faq-item p{padding:0 28px 24px;color:var(--gray);font-size:.94rem;line-height:1.72}
-
-.contact{background:var(--n2);color:#fff}
+/* ============ CONTACTO ============ */
+.contact{background:#0a1628;color:#fff}
 .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
 .contact-info h2{font-size:clamp(2rem,3.6vw,2.75rem);margin-bottom:18px}
 .contact-info>p{color:rgba(255,255,255,.74);margin-bottom:36px;font-size:1.02rem;line-height:1.7}
@@ -221,87 +250,52 @@ section{padding:118px 0}
 .contact-item .ico{min-width:50px;height:50px;border-radius:14px;background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.35);display:flex;align-items:center;justify-content:center;font-size:1.25rem;flex-shrink:0}
 .contact-item h4{font-size:.82rem;margin-bottom:4px;color:var(--gl);letter-spacing:1px;text-transform:uppercase}
 .contact-item p{color:rgba(255,255,255,.86);font-size:.94rem}
-.contact-promise{margin-top:26px;padding:16px 20px;border-radius:14px;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.3);font-size:.85rem;color:rgba(255,255,255,.85);display:flex;align-items:center;gap:10px}
-.contact-promise svg{width:18px;height:18px;stroke:var(--gl);fill:none;stroke-width:2;flex-shrink:0}
 
-form{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.11);border-radius:var(--r);padding:42px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.form-group{margin-bottom:18px;position:relative}
-.form-group label{display:block;font-size:.8rem;font-weight:700;margin-bottom:8px;color:rgba(255,255,255,.9);letter-spacing:.4px}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:14px 16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:12px;color:#fff;font-family:'Inter',sans-serif;font-size:.94rem;transition:var(--tr)}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--gl);background:rgba(255,255,255,.1)}
-.form-group textarea{resize:vertical;min-height:110px}
-.form-group select option{background:var(--n2);color:#fff}
-.form-group.error input,.form-group.error textarea,.form-group.error select{border-color:#f87171}
-.error-msg{display:none;color:#fecaca;font-size:.78rem;margin-top:6px;font-weight:500}
-.form-group.error .error-msg{display:block}
-.char-counter{font-size:.72rem;color:rgba(255,255,255,.5);text-align:right;margin-top:6px}
-form .btn-primary{width:100%;margin-top:6px;padding:16px 24px}
-.form-msg{display:none;margin-top:18px;padding:16px;border-radius:12px;background:rgba(46,204,113,.14);border:1px solid rgba(46,204,113,.65);color:#86efac;font-size:.9rem;line-height:1.5}
-.form-msg.show{display:block}
-.form-msg a{color:#f4dc78;font-weight:700;text-decoration:underline;display:inline-block;margin-top:8px}
+footer{background:#01030a;color:rgba(255,255,255,.62);padding:60px 0 28px;text-align:center;font-size:.85rem}
+footer a:hover{color:var(--gl)}
 
-footer{background:#01030a;color:rgba(255,255,255,.62);padding:76px 0 28px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:46px;margin-bottom:52px}
-.footer-brand .logo{margin-bottom:18px}
-.footer-brand p{font-size:.89rem;line-height:1.72;max-width:340px}
-.footer-col h4{color:#fff;font-size:.88rem;margin-bottom:20px;letter-spacing:1px;text-transform:uppercase}
-.footer-col ul li{margin-bottom:12px}
-.footer-col ul li a{font-size:.87rem;transition:color .25s}
-.footer-col ul li a:hover{color:var(--gl)}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.8rem;letter-spacing:.4px}
-.footer-legal{display:flex;gap:22px;flex-wrap:wrap}
-.footer-legal a{transition:color .25s}
-.footer-legal a:hover{color:var(--gl)}
+/* ============ RESPONSIVE ============ */
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:48px;text-align:center}
+  .hero-content{max-width:100%;margin:0 auto}
+  .hero-badge{margin-left:auto;margin-right:auto}
+  .hero-sub{margin-left:auto;margin-right:auto}
+  .hero-btns{justify-content:center}
+  .hero-stats{margin-left:auto;margin-right:auto}
+  .hero-showcase{order:2}
+}
 
-.whatsapp{position:fixed;bottom:26px;right:26px;z-index:999;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(37,211,102,.45);transition:var(--tr)}
-.whatsapp:hover{transform:scale(1.1)}
-.whatsapp svg{width:32px;height:32px;fill:#fff}
-.back-to-top{position:fixed;bottom:96px;right:26px;width:52px;height:52px;border-radius:50%;background:var(--n);color:var(--gl);border:1.5px solid var(--g);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:var(--tr);z-index:998}
-.back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
-.back-to-top:hover{background:var(--g);color:var(--n)}
-.back-to-top svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2}
-
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .75s ease,transform .75s ease}
-.reveal.visible{opacity:1;transform:translateY(0)}
-
-@media(max-width:960px){.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:768px){
-  .nav-links{position:fixed;top:0;right:-100%;width:82%;max-width:340px;height:100vh;background:var(--n2);flex-direction:column;justify-content:center;gap:26px;transition:right .38s;box-shadow:-20px 0 60px rgba(0,0,0,.7)}
+  .nav-links{position:fixed;top:0;right:-100%;width:82%;max-width:340px;height:100vh;background:var(--n2);flex-direction:column;justify-content:center;gap:26px;transition:right .38s;box-shadow:-20px 0 60px rgba(0,0,0,.7);padding:40px}
   .nav-links.open{right:0}
   .nav-links a{font-size:1.05rem}
   .hamburger{display:flex;z-index:1001}
   .hero-stats{grid-template-columns:repeat(3,1fr);gap:16px}
-  .stat h3{font-size:1.95rem}
-  .form-row{grid-template-columns:1fr}
-  form{padding:28px 22px}
+  .stat h3{font-size:1.85rem}
   section{padding:88px 0}
-  .catalog{padding:92px 0}
-  .catalog-track{padding:16px 20px 36px}
-  .catalog-card{flex:0 0 315px}
-  .footer-bottom{flex-direction:column;text-align:center}
   .fleet-section{padding:88px 0}
-  .fleet-grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-}
-@media(max-width:520px){
-  .footer-grid{grid-template-columns:1fr}
-  .catalog-card{flex:0 0 295px}
-  .hero-stats{grid-template-columns:1fr;gap:18px}
-  .trust-inner{gap:18px}
-  .trust-label{width:100%;text-align:center}
   .fleet-grid{grid-template-columns:1fr}
-  .fleet-body{padding:20px}
-  .fleet-body h3{font-size:1.1rem}
+  .contact-grid{grid-template-columns:1fr}
+  .hero{padding:110px 0 60px;min-height:auto}
+  .ip-photo-frame{height:210px}
 }
+
+@media(max-width:520px){
+  .hero-stats{grid-template-columns:1fr;gap:18px;text-align:center}
+  .hero h1{letter-spacing:-1.6px}
+  .ip-photo-frame{height:190px}
+  .ip-title{font-size:1.15rem}
+}
+
 @media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
-  .reveal{opacity:1;transform:none}
+  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
+  .ip-card-3d{transition:none;will-change:auto}
 }
 </style>
 </head>
 <body>
 
-<a class="skip-link" href="#main">Saltar al contenido principal</a>
+<a class="skip-link" href="#main">Saltar al contenido</a>
 
 <header id="header">
   <div class="container nav">
@@ -318,11 +312,7 @@ footer{background:#01030a;color:rgba(255,255,255,.62);padding:76px 0 28px}
     <nav aria-label="Navegación principal">
       <ul class="nav-links" id="navLinks">
         <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#catalogo">Catálogo</a></li>
         <li><a href="#flota">Flota</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#contratos">Contratos</a></li>
-        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contacto">Contacto</a></li>
         <li><a href="#contacto" class="btn btn-primary nav-cta">Cotizar</a></li>
       </ul>
@@ -333,423 +323,179 @@ footer{background:#01030a;color:rgba(255,255,255,.62);padding:76px 0 28px}
 
 <main id="main">
 
+<!-- HERO con tarjeta 3D integrada -->
 <section class="hero" id="inicio">
-  <canvas id="heroCanvas" aria-hidden="true"></canvas>
   <div class="hero-vignette"></div>
   <div class="container">
-    <div class="hero-content">
-      <span class="hero-badge">Seguridad · Puntualidad · Confidencialidad</span>
-      <h1>Illinois <span>Prime</span><br>Transport LLC</h1>
-      <p class="hero-sub">Transporte ejecutivo blindado de alto nivel. Camionetas 2025–2026, vans y autobuses con branding corporativo y logística de materiales con protocolos operativos de primer nivel.</p>
-      <div class="hero-btns">
-        <a href="#catalogo" class="btn btn-primary">Ver Catálogo</a>
-        <a href="#contacto" class="btn btn-outline">Solicitar Cotización</a>
+    <div class="hero-grid">
+
+      <!-- Columna izquierda: texto -->
+      <div class="hero-content">
+        <span class="hero-badge">Seguridad · Puntualidad · Confidencialidad</span>
+        <h1>Illinois <span>Prime</span><br>Transport LLC</h1>
+        <p class="hero-sub">Transporte ejecutivo blindado de alto nivel. Camionetas 2025–2026, vans y autobuses con branding corporativo y logística de materiales con protocolos operativos de primer nivel.</p>
+        <div class="hero-btns">
+          <a href="#flota" class="btn btn-primary">Ver Flota</a>
+          <a href="#contacto" class="btn btn-outline">Solicitar Cotización</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><h3>+15</h3><p>Años de experiencia</p></div>
+          <div class="stat"><h3>+500</h3><p>Clientes corporativos</p></div>
+          <div class="stat"><h3>24/7</h3><p>Disponibilidad total</p></div>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><h3>+15</h3><p>Años de experiencia</p></div>
-        <div class="stat"><h3>+500</h3><p>Clientes corporativos</p></div>
-        <div class="stat"><h3>24/7</h3><p>Disponibilidad total</p></div>
+
+      <!-- Columna derecha: tarjeta 3D -->
+      <div class="hero-showcase">
+        <article class="ip-card-3d" id="heroCard">
+          <div class="ip-shine"></div>
+          <div class="ip-photo-frame">
+            <span class="ip-badge">EJECUTIVA VIP</span>
+            <div class="ip-logo-tag">IP</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/23_Cadillac_Escalade-V_Base_-_Scottsdale_AZ_2024.jpg"
+                 alt="Cadillac Escalade — Illinois Prime Transport LLC"
+                 loading="eager" decoding="async"
+                 onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Cadillac+Escalade&font=montserrat'">
+          </div>
+          <div class="ip-info">
+            <span class="ip-category">Movilidad de Alta Gama</span>
+            <h3 class="ip-title">Cadillac Escalade</h3>
+            <p class="ip-desc">SUV ejecutiva de gran presencia, cabina amplia y confort superior para traslados corporativos, aeropuertos y agendas privadas.</p>
+            <div class="ip-pills">
+              <span>Hasta 6 Pasajeros</span>
+              <span>Confort Ejecutivo</span>
+              <span>Atención 24/7</span>
+            </div>
+            <a href="#contacto" class="ip-cta">Solicitar cotización →</a>
+          </div>
+        </article>
       </div>
+
     </div>
   </div>
 </section>
 
-<section class="trust-bar" aria-label="Industrias atendidas">
-  <div class="container trust-inner">
-    <span class="trust-label">Industrias atendidas</span>
-    <span class="trust-item">Finanzas</span><span class="trust-item">Tecnología</span>
-    <span class="trust-item">Manufactura</span><span class="trust-item">Energía</span>
-    <span class="trust-item">Salud</span><span class="trust-item">Legal</span>
-  </div>
-</section>
-
-<section class="catalog" id="catalogo">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-tag">Nuestro Catálogo</span>
-      <h2>Flota Premium 2025 – 2026</h2>
-      <p>Camionetas blindadas, pickups, vans, minibuses y autobuses ejecutivos configurables con el branding de tu empresa.</p>
-    </div>
-    <div class="filter-bar" role="tablist" aria-label="Filtrar flota">
-      <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">Todos (5)</button>
-      <button class="filter-btn" data-filter="blindado" type="button" role="tab" aria-selected="false">Blindados</button>
-      <button class="filter-btn" data-filter="pasajeros" type="button" role="tab" aria-selected="false">Pasajeros</button>
-      <button class="filter-btn" data-filter="logistica" type="button" role="tab" aria-selected="false">Carga y Flota</button>
-    </div>
-  </div>
-  <div class="catalog-track" id="catalogTrack" tabindex="0">
-    <article class="catalog-card" data-category="blindado">
-      <div class="vehicle-visual">
-        <span class="catalog-badge">2025–2026</span>
-        <svg viewBox="0 0 500 280" aria-hidden="true">
-          <ellipse cx="250" cy="244" rx="215" ry="15" fill="rgba(0,0,0,.8)"/>
-          <path d="M 55 204 L 55 142 Q 55 128 75 123 L 165 116 L 195 58 Q 205 46 225 44 L 385 44 Q 405 46 412 62 L 428 116 L 448 120 Q 468 126 468 145 L 468 204 Z" fill="#223552" stroke="#c9a227" stroke-width="1.3"/>
-          <path d="M 201 70 L 285 69 L 288 103 L 201 105 Z" fill="#2f4d68"/>
-          <path d="M 293 69 L 394 67 L 404 103 L 293 104 Z" fill="#2f4d68"/>
-          <line x1="78" y1="142" x2="455" y2="140" stroke="#c9a227" stroke-width="2"/>
-          <circle cx="135" cy="204" r="40" fill="#0b0b0b"/><circle cx="135" cy="204" r="24" fill="#999"/><circle cx="135" cy="204" r="9" fill="#c9a227"/>
-          <circle cx="395" cy="204" r="40" fill="#0b0b0b"/><circle cx="395" cy="204" r="24" fill="#999"/><circle cx="395" cy="204" r="9" fill="#c9a227"/>
-        </svg>
-      </div>
-      <div class="catalog-info">
-        <span class="catalog-cat">Blindado 2025–2026</span>
-        <h3>Camionetas SUV Blindadas</h3>
-        <p class="catalog-models">Chevrolet Tahoe · Cadillac Escalade · Toyota Land Cruiser · Lincoln Navigator</p>
-        <div class="catalog-specs"><span class="catalog-spec">Nivel III–IV</span><span class="catalog-spec">5–8 pax</span><span class="catalog-spec">GPS 24/7</span></div>
-        <a href="#contacto" class="catalog-cta" data-select-unit="Camioneta SUV Blindada">Cotizar →</a>
-      </div>
-    </article>
-    <article class="catalog-card" data-category="blindado">
-      <div class="vehicle-visual">
-        <span class="catalog-badge">2025</span>
-        <svg viewBox="0 0 500 280" aria-hidden="true">
-          <ellipse cx="250" cy="244" rx="220" ry="15" fill="rgba(0,0,0,.78)"/>
-          <path d="M 48 124 L 220 124 L 245 64 Q 253 52 272 52 L 352 52 Q 366 54 374 70 L 392 120 L 456 124 Q 470 128 470 146 L 470 202 L 48 202 Z" fill="#223552" stroke="#c9a227" stroke-width="1.3"/>
-          <path d="M 248 68 L 356 68 L 368 106 L 236 106 Z" fill="#2f4d68" stroke="#cbd5e1" stroke-width="1.5"/>
-          <line x1="55" y1="142" x2="462" y2="140" stroke="#c9a227" stroke-width="2"/>
-          <circle cx="132" cy="204" r="41" fill="#111"/><circle cx="132" cy="204" r="24" fill="#cbd5e1"/><circle cx="132" cy="204" r="9" fill="#c9a227"/>
-          <circle cx="396" cy="204" r="41" fill="#111"/><circle cx="396" cy="204" r="24" fill="#cbd5e1"/><circle cx="396" cy="204" r="9" fill="#c9a227"/>
-        </svg>
-      </div>
-      <div class="catalog-info">
-        <span class="catalog-cat">Blindado 2025</span>
-        <h3>Pickup Blindada Ejecutiva</h3>
-        <p class="catalog-models">Ford F-150 · Chevrolet Silverado · Ram 1500 · Toyota Hilux</p>
-        <div class="catalog-specs"><span class="catalog-spec">Nivel III–IV</span><span class="catalog-spec">5 pax + carga</span><span class="catalog-spec">Tracción 4x4</span></div>
-        <a href="#contacto" class="catalog-cta" data-select-unit="Pickup Blindada Ejecutiva">Cotizar →</a>
-      </div>
-    </article>
-    <article class="catalog-card" data-category="pasajeros">
-      <div class="vehicle-visual">
-        <span class="catalog-badge">VIP 2025–2026</span>
-        <svg viewBox="0 0 500 280" aria-hidden="true">
-          <ellipse cx="250" cy="244" rx="220" ry="15" fill="rgba(0,0,0,.78)"/>
-          <path d="M 52 202 L 52 72 Q 52 52 74 52 L 395 52 Q 422 52 436 78 L 464 128 Q 470 138 470 154 L 470 202 Z" fill="#3a4d6c" stroke="#c9a227" stroke-width="1.3"/>
-          <path d="M 76 70 L 385 70 L 398 114 L 76 114 Z" fill="#192e46" stroke="#cbd5e1" stroke-width="1.4"/>
-          <line x1="56" y1="142" x2="466" y2="142" stroke="#c9a227" stroke-width="2"/>
-          <circle cx="132" cy="204" r="39" fill="#111"/><circle cx="132" cy="204" r="22" fill="#cbd5e1"/><circle cx="132" cy="204" r="8" fill="#c9a227"/>
-          <circle cx="396" cy="204" r="39" fill="#111"/><circle cx="396" cy="204" r="22" fill="#cbd5e1"/><circle cx="396" cy="204" r="8" fill="#c9a227"/>
-        </svg>
-      </div>
-      <div class="catalog-info">
-        <span class="catalog-cat">Traslado Corporativo</span>
-        <h3>Van Ejecutiva VIP</h3>
-        <p class="catalog-models">Mercedes-Benz Sprinter · Ford Transit · Chevrolet Express</p>
-        <div class="catalog-specs"><span class="catalog-spec">12–16 pax</span><span class="catalog-spec">Wi-Fi & AC</span><span class="catalog-spec">Branding</span></div>
-        <a href="#contacto" class="catalog-cta" data-select-unit="Van Ejecutiva VIP">Cotizar →</a>
-      </div>
-    </article>
-    <article class="catalog-card" data-category="pasajeros">
-      <div class="vehicle-visual">
-        <span class="catalog-badge">2025</span>
-        <svg viewBox="0 0 500 280" aria-hidden="true">
-          <ellipse cx="250" cy="244" rx="225" ry="15" fill="rgba(0,0,0,.78)"/>
-          <path d="M 42 202 L 42 60 Q 42 46 58 46 L 418 46 Q 438 46 448 68 L 468 120 L 468 202 Z" fill="#334663" stroke="#c9a227" stroke-width="1.3"/>
-          <rect x="64" y="64" width="340" height="46" rx="4" fill="#172b42" stroke="#cbd5e1" stroke-width="1.4"/>
-          <line x1="46" y1="140" x2="464" y2="140" stroke="#e2c14a" stroke-width="2"/>
-          <circle cx="126" cy="204" r="40" fill="#111"/><circle cx="126" cy="204" r="22" fill="#cbd5e1"/><circle cx="126" cy="204" r="8" fill="#c9a227"/>
-          <circle cx="398" cy="204" r="40" fill="#111"/><circle cx="398" cy="204" r="22" fill="#cbd5e1"/><circle cx="398" cy="204" r="8" fill="#c9a227"/>
-        </svg>
-      </div>
-      <div class="catalog-info">
-        <span class="catalog-cat">Grupos y Equipos</span>
-        <h3>Minibús Corporativo</h3>
-        <p class="catalog-models">Mercedes-Benz · Iveco Daily · Freightliner Sprinter</p>
-        <div class="catalog-specs"><span class="catalog-spec">20–28 pax</span><span class="catalog-spec">Rutas fijas</span><span class="catalog-spec">Custom livery</span></div>
-        <a href="#contacto" class="catalog-cta" data-select-unit="Minibús Corporativo">Cotizar →</a>
-      </div>
-    </article>
-    <article class="catalog-card" data-category="logistica">
-      <div class="vehicle-visual">
-        <span class="catalog-badge">FLOTA 2026</span>
-        <svg viewBox="0 0 500 280" aria-hidden="true">
-          <ellipse cx="250" cy="244" rx="230" ry="15" fill="rgba(0,0,0,.8)"/>
-          <path d="M 28 202 L 28 52 Q 28 38 44 38 L 446 38 Q 466 38 472 60 L 474 202 Z" fill="#3b4f6f" stroke="#e2c14a" stroke-width="1.3"/>
-          <rect x="48" y="56" width="386" height="48" rx="4" fill="#162a40" stroke="#cbd5e1" stroke-width="1.4"/>
-          <line x1="32" y1="138" x2="470" y2="138" stroke="#c9a227" stroke-width="2.2"/>
-          <circle cx="116" cy="204" r="41" fill="#111"/><circle cx="116" cy="204" r="23" fill="#cbd5e1"/><circle cx="116" cy="204" r="8" fill="#e2c14a"/>
-          <circle cx="404" cy="204" r="41" fill="#111"/><circle cx="404" cy="204" r="23" fill="#cbd5e1"/><circle cx="404" cy="204" r="8" fill="#e2c14a"/>
-        </svg>
-      </div>
-      <div class="catalog-info">
-        <span class="catalog-cat">Alta Capacidad y Logística</span>
-        <h3>Autobús de Flota Corporativa</h3>
-        <p class="catalog-models">Volvo · Prevost · MCI · Unidades dedicadas</p>
-        <div class="catalog-specs"><span class="catalog-spec">40–56 pax</span><span class="catalog-spec">Carga & insumos</span><span class="catalog-spec">Monitoreo</span></div>
-        <a href="#contacto" class="catalog-cta" data-select-unit="Autobús de Flota Corporativa">Cotizar →</a>
-      </div>
-    </article>
-  </div>
-  <div class="catalog-nav">
-    <button type="button" id="prevBtn" aria-label="Anterior">←</button>
-    <button type="button" id="nextBtn" aria-label="Siguiente">→</button>
-  </div>
-</section>
-
-<!-- ============================================================
-     FLOTA CON IMÁGENES REALES (corregido)
-     ============================================================ -->
+<!-- FLOTA -->
 <section class="fleet-section" id="flota">
   <div class="container">
-    <div class="section-header reveal">
+    <div class="section-header">
       <span class="section-tag">Flota Destacada</span>
-      <h2>Unidades en Operación</h2>
-      <p>Modelos blindados y ejecutivos con identidad Illinois Prime. Cada unidad se entrega con protocolo operativo, monitoreo y chófer certificado.</p>
+      <h2>Modelos en Operación</h2>
+      <p>Unidades seleccionadas por perfil operativo: ejecutivo, utilitario, todoterreno, elegante y pickup. Cada una con protocolo de seguridad y chófer certificado.</p>
     </div>
 
     <div class="fleet-grid">
 
-      <!-- 1. TOYOTA LAND CRUISER -->
-      <article class="fleet-card reveal">
-        <div class="fleet-media">
-          <span class="fleet-badge">Blindado</span>
-          <span class="fleet-chip">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Nivel III–IV
-          </span>
-          <img src="img/toyota-land-cruiser.jpg"
-               alt="Toyota Land Cruiser blindada negra con emblema IP"
-               loading="lazy" decoding="async" width="800" height="600"
-               onerror="this.closest('.fleet-media').classList.add('is-error')">
-          <div class="fleet-fallback" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M3 13l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5v5a1 1 0 01-1 1h-1a2 2 0 11-4 0H9a2 2 0 11-4 0H4a1 1 0 01-1-1v-5z"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-            <p>Vista previa de unidad</p>
-          </div>
-        </div>
-        <div class="fleet-body">
-          <h3>Toyota Land Cruiser Blindada</h3>
-          <p>Blindaje ejecutivo, detalle dorado y emblema IP. Máxima fiabilidad en rutas urbanas y regionales.</p>
-          <div class="fleet-specs"><span class="fleet-spec">5–7 pax</span><span class="fleet-spec">4x4</span><span class="fleet-spec">GPS 24/7</span></div>
-          <a href="#contacto" class="fleet-cta" data-select-unit="Camioneta SUV Blindada">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        </div>
-      </article>
-
-      <!-- 2. TOYOTA HILUX -->
-      <article class="fleet-card reveal">
-        <div class="fleet-media">
-          <span class="fleet-badge">Blindado 4x4</span>
-          <span class="fleet-chip">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Nivel III–IV
-          </span>
-          <img src="img/toyota-hilux.jpg"
-               alt="Pickup Toyota Hilux blindada negra con emblema IP"
-               loading="lazy" decoding="async" width="800" height="600"
-               onerror="this.closest('.fleet-media').classList.add('is-error')">
-          <div class="fleet-fallback" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M3 13l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5v5a1 1 0 01-1 1h-1a2 2 0 11-4 0H9a2 2 0 11-4 0H4a1 1 0 01-1-1v-5z"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-            <p>Vista previa de unidad</p>
-          </div>
-        </div>
-        <div class="fleet-body">
-          <h3>Toyota Hilux Blindada</h3>
-          <p>Configuración todoterreno reforzada para rutas exigentes y traslado de equipos en campo.</p>
-          <div class="fleet-specs"><span class="fleet-spec">5 pax + carga</span><span class="fleet-spec">Tracción 4x4</span><span class="fleet-spec">Escolta</span></div>
-          <a href="#contacto" class="fleet-cta" data-select-unit="Pickup Blindada Ejecutiva">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        </div>
-      </article>
-
-      <!-- 3. CADILLAC ESCALADE -->
-      <article class="fleet-card reveal">
+      <article class="fleet-card">
         <div class="fleet-media">
           <span class="fleet-badge">VIP Ejecutivo</span>
-          <span class="fleet-chip">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
-            Blindado VIP
-          </span>
-          <img src="img/cadillac-escalade.jpg"
+          <span class="fleet-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Blindaje IV</span>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/23_Cadillac_Escalade-V_Base_-_Scottsdale_AZ_2024.jpg"
                alt="Cadillac Escalade blindada negra con emblema IP"
-               loading="lazy" decoding="async" width="800" height="600"
-               onerror="this.closest('.fleet-media').classList.add('is-error')">
-          <div class="fleet-fallback" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M3 13l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5v5a1 1 0 01-1 1h-1a2 2 0 11-4 0H9a2 2 0 11-4 0H4a1 1 0 01-1-1v-5z"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-            <p>Vista previa de unidad</p>
-          </div>
+               loading="eager" decoding="async"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Cadillac+Escalade&font=montserrat'">
         </div>
         <div class="fleet-body">
-          <h3>Cadillac Escalade Blindada</h3>
-          <p>Traslado ejecutivo de alta gama con máxima discreción, confort y protocolo de seguridad reforzado.</p>
-          <div class="fleet-specs"><span class="fleet-spec">5–8 pax</span><span class="fleet-spec">Blindaje IV</span><span class="fleet-spec">VIP</span></div>
-          <a href="#contacto" class="fleet-cta" data-select-unit="Camioneta SUV Blindada">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <h3>Cadillac Escalade</h3>
+          <span class="fleet-profile">Perfil ejecutivo robusto</span>
+          <p>Presencia imponente y confort de primera. La opción preferida para directivos que requieren máxima discreción y protección reforzada.</p>
+          <div class="fleet-specs"><span class="fleet-spec">5–8 pax</span><span class="fleet-spec">Blindaje IV</span><span class="fleet-spec">GPS 24/7</span></div>
+          <a href="#contacto" class="fleet-cta">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
         </div>
       </article>
 
-      <!-- 4. AUTOBÚS CORPORATIVO -->
-      <article class="fleet-card reveal">
+      <article class="fleet-card">
         <div class="fleet-media">
-          <span class="fleet-badge">Flota 2026</span>
-          <span class="fleet-chip">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg>
-            Corporativo
-          </span>
-          <img src="img/autobus-corporativo.jpg"
-               alt="Autobús corporativo azul marino y dorado con emblema IP"
-               loading="lazy" decoding="async" width="800" height="600"
-               onerror="this.closest('.fleet-media').classList.add('is-error')">
-          <div class="fleet-fallback" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M3 13l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5v5a1 1 0 01-1 1h-1a2 2 0 11-4 0H9a2 2 0 11-4 0H4a1 1 0 01-1-1v-5z"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-            <p>Vista previa de unidad</p>
-          </div>
+          <span class="fleet-badge">Blindado Utilitario</span>
+          <span class="fleet-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Blindaje III</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2025_Chevrolet_Suburban_RST,_front_NYIAS_2025.jpg"
+               alt="Chevrolet Suburban 2025 blindado negro con emblema IP"
+               loading="eager" decoding="async"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Chevrolet+Suburban&font=montserrat'">
         </div>
         <div class="fleet-body">
-          <h3>Autobús Corporativo</h3>
-          <p>Movilidad grupal y logística con identidad IP. Ideal para giras, eventos y rutas de personal.</p>
-          <div class="fleet-specs"><span class="fleet-spec">40–56 pax</span><span class="fleet-spec">Branding</span><span class="fleet-spec">Monitoreo</span></div>
-          <a href="#contacto" class="fleet-cta" data-select-unit="Autobús de Flota Corporativa">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <h3>Chevrolet Suburban</h3>
+          <span class="fleet-profile">Perfil largo y utilitario</span>
+          <p>Capacidad extendida para equipos, equipaje o logística ligera. Ideal cuando el espacio es tan crítico como la seguridad.</p>
+          <div class="fleet-specs"><span class="fleet-spec">7–9 pax</span><span class="fleet-spec">Blindaje III</span><span class="fleet-spec">Carga</span></div>
+          <a href="#contacto" class="fleet-cta">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
         </div>
       </article>
 
-    </div>
-  </div>
-</section>
+      <article class="fleet-card">
+        <div class="fleet-media">
+          <span class="fleet-badge">Blindado 4x4</span>
+          <span class="fleet-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Nivel III–IV</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/TOYOTA_LAND_CRUISER_%28J300%29_China.jpg"
+               alt="Toyota Land Cruiser 300 negra blindada con emblema IP"
+               loading="eager" decoding="async"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Toyota+Land+Cruiser&font=montserrat'">
+        </div>
+        <div class="fleet-body">
+          <h3>Toyota Land Cruiser</h3>
+          <span class="fleet-profile">Perfil todoterreno clásico</span>
+          <p>Fiabilidad legendaria en rutas urbanas y regionales. Blindaje ejecutivo sobre una plataforma probada en los entornos más exigentes.</p>
+          <div class="fleet-specs"><span class="fleet-spec">5–7 pax</span><span class="fleet-spec">4x4</span><span class="fleet-spec">Nivel III–IV</span></div>
+          <a href="#contacto" class="fleet-cta">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
 
-<section class="services" id="servicios">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-tag">Capacidades Operativas</span>
-      <h2>Soluciones a la Medida</h2>
-      <p>Protocolos de movilidad diseñados para ejecutivos, delegaciones, eventos corporativos y traslado controlado de carga.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service-card reveal">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h3>Blindaje y Escolta Ejecutiva</h3>
-        <p>Unidades certificadas con planificación de rutas primarias y alternas, discreción y coordinación permanente.</p>
-        <ul><li>Vidrios y carrocería de alto nivel balístico</li><li>Rastreo satelital y supervisión continua</li><li>Conductores entrenados en conducción defensiva</li></ul>
+      <article class="fleet-card">
+        <div class="fleet-media">
+          <span class="fleet-badge">VIP Elegante</span>
+          <span class="fleet-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>Blindado VIP</span>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/2025_Lincoln_Navigator_au_SIAM_2025.jpg"
+               alt="Lincoln Navigator blindado con emblema IP"
+               loading="eager" decoding="async"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Lincoln+Navigator&font=montserrat'">
+        </div>
+        <div class="fleet-body">
+          <h3>Lincoln Navigator</h3>
+          <span class="fleet-profile">Perfil elegante y fluido</span>
+          <p>Líneas refinadas e interior premium. Para traslados donde la imagen y el confort son tan importantes como la protección.</p>
+          <div class="fleet-specs"><span class="fleet-spec">5–8 pax</span><span class="fleet-spec">Blindaje IV</span><span class="fleet-spec">VIP</span></div>
+          <a href="#contacto" class="fleet-cta">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
       </article>
-      <article class="service-card reveal">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg></div>
-        <h3>Branding Corporativo en Flota</h3>
-        <p>Personalización visual de unidades para congresos, giras comerciales o traslados recurrentes de personal.</p>
-        <ul><li>Rotulado y distintivos alineados a tu marca</li><li>Atención de itinerarios y aeropuertos</li><li>Reportes de puntualidad y ocupación</li></ul>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
-        <h3>Logística y Materiales</h3>
-        <p>Traslado controlado de equipos, muestras y suministros críticos con trazabilidad y cadena de custodia.</p>
-        <ul><li>Ventanas horarias garantizadas</li><li>Verificación de carga en origen y destino</li><li>Soporte operativo 24/7</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
 
-<section class="contracts" id="contratos">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-tag">Esquemas de Servicio</span>
-      <h2>Contratos y Tarifas</h2>
-      <p>Esquemas flexibles por evento, asignación dedicada o contrato mensual corporativo.</p>
-    </div>
-    <div class="contracts-grid">
-      <article class="contract-card reveal">
-        <span class="plan-tag">Por Jornada</span>
-        <h3>Ejecutivo On-Demand</h3>
-        <p>Ideal para traslados puntuales, reuniones, visitas a planta o recepciones en aeropuerto.</p>
-        <div class="price">A cotizar <small>/ jornada</small></div>
-        <ul><li>Unidad asignada según requerimiento</li><li>Chófer profesional y ruta planificada</li><li>Confirmación rápida y soporte directo</li></ul>
-        <a href="#contacto" class="btn btn-outline" style="color:var(--n);border-color:rgba(4,8,21,.22)" data-select-plan="Ejecutivo On-Demand">Elegir plan</a>
+      <article class="fleet-card">
+        <div class="fleet-media">
+          <span class="fleet-badge">Pickup Blindada</span>
+          <span class="fleet-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Nivel III–IV</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/2026_Toyota_Hilux_Z.jpg"
+               alt="Toyota Hilux 2026 blindada doble cabina con emblema IP"
+               loading="eager" decoding="async"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x600/0a1628/c9a227?text=Toyota+Hilux&font=montserrat'">
+        </div>
+        <div class="fleet-body">
+          <h3>Toyota Hilux</h3>
+          <span class="fleet-profile">Perfil pickup de doble cabina</span>
+          <p>Configuración todoterreno reforzada para rutas exigentes y traslado de equipos en campo. Doble cabina con capacidad de carga.</p>
+          <div class="fleet-specs"><span class="fleet-spec">5 pax + carga</span><span class="fleet-spec">Tracción 4x4</span><span class="fleet-spec">Escolta</span></div>
+          <a href="#contacto" class="fleet-cta">Cotizar esta unidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
       </article>
-      <article class="contract-card featured reveal">
-        <span class="plan-tag">Más Solicitado</span>
-        <h3>Contrato Corporativo Mensual</h3>
-        <p>Disponibilidad continua, prioridad de flota y facturación consolidada para empresas y directivos.</p>
-        <div class="price">Plan Mensual <small>/ tarifa preferencial</small></div>
-        <ul><li>Prioridad de unidades blindadas y vans</li><li>Monitoreo 24/7 y bitácora de servicio</li><li>Opción de branding corporativo dedicado</li></ul>
-        <a href="#contacto" class="btn btn-primary" data-select-plan="Contrato Corporativo Mensual">Solicitar propuesta</a>
-      </article>
-      <article class="contract-card reveal">
-        <span class="plan-tag">Flota y Carga</span>
-        <h3>Operación Dedicada</h3>
-        <p>Solución integral para grupos grandes, rutas de personal o distribución programada de materiales.</p>
-        <div class="price">A medida <small>/ proyecto</small></div>
-        <ul><li>Combinación de unidades y logística</li><li>Coordinación de rutas y horarios</li><li>Contrato marco adaptable a tu operación</li></ul>
-        <a href="#contacto" class="btn btn-outline" style="color:var(--n);border-color:rgba(4,8,21,.22)" data-select-plan="Operación Dedicada">Cotizar operación</a>
-      </article>
-    </div>
-  </div>
-</section>
 
-<section class="testimonials" id="testimonios">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-tag">Confianza Corporativa</span>
-      <h2>Lo que dicen nuestros clientes</h2>
-      <p>Empresas que confían en Illinois Prime para la movilidad de sus directivos, equipos y cargas críticas.</p>
-    </div>
-    <div class="testimonials-grid">
-      <article class="testimonial reveal"><blockquote>"Coordinar el traslado de nuestra comitiva en Chicago requería discreción y puntualidad al milímetro. Illinois Prime entregó ambos."</blockquote><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">MR</div><div class="author-info"><strong>María Reyes</strong><span>Directora de Operaciones · Finanzas</span></div></div></article>
-      <article class="testimonial reveal"><blockquote>"El branding de las vans para nuestra gira comercial fue impecable. Nuestros clientes notaron el detalle y el equipo llegó siempre a tiempo."</blockquote><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">JL</div><div class="author-info"><strong>Javier López</strong><span>Gerente Comercial · Manufactura</span></div></div></article>
-      <article class="testimonial reveal"><blockquote>"Necesitábamos mover equipo sensible entre plantas con cadena de custodia. El protocolo y la trazabilidad fueron de primer nivel."</blockquote><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">AC</div><div class="author-info"><strong>Ana Castillo</strong><span>Supply Chain Manager · Energía</span></div></div></article>
-    </div>
-  </div>
-</section>
-
-<section class="faq" id="faq">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-tag">Preguntas Frecuentes</span>
-      <h2>Resolvemos tus dudas</h2>
-      <p>Lo que más nos consultan antes de contratar un servicio de transporte ejecutivo o blindado.</p>
-    </div>
-    <div class="faq-list">
-      <details class="faq-item reveal"><summary>¿Qué niveles de blindaje ofrecen?</summary><p>Nuestras unidades blindadas cuentan con protección certificada de nivel III y IV, con vidrios balísticos, carrocería reforzada y protocolos de escolta según el perfil del cliente y la ruta.</p></details>
-      <details class="faq-item reveal"><summary>¿En cuánto tiempo pueden confirmar una unidad?</summary><p>Para servicios on‑demand confirmamos disponibilidad en menos de 2 horas hábiles. Para operaciones dedicadas o de flota, el tiempo depende de la configuración y del branding solicitado.</p></details>
-      <details class="faq-item reveal"><summary>¿Cubren traslados fuera de Illinois?</summary><p>Sí. Nuestra base operativa está en Illinois con cobertura regional en el Medio Oeste y traslados programados a nivel nacional continental.</p></details>
-      <details class="faq-item reveal"><summary>¿Ofrecen facturación corporativa y contratos marco?</summary><p>Sí. Trabajamos con contratos mensuales corporativos, facturación consolidada, centros de costo y reportes de servicio para áreas de Finanzas y Operaciones.</p></details>
-      <details class="faq-item reveal"><summary>¿Pueden rotular las unidades con nuestra marca?</summary><p>Sí. Ofrecemos branding corporativo completo en vans, minibuses y autobuses: rotulado, colores institucionales, distintivos y aprobación de arte previo a la producción.</p></details>
-      <details class="faq-item reveal"><summary>¿Cómo garantizan la confidencialidad?</summary><p>Todos nuestros chóferes firman acuerdos de confidencialidad. Los itinerarios, datos de pasajeros y detalles de operación se manejan bajo estricta reserva y protocolos internos.</p></details>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contacto">
   <div class="container contact-grid">
-    <div class="contact-info reveal">
+    <div class="contact-info">
       <span class="section-tag">Contacto Directo</span>
       <h2>Coordina tu Traslado o Contrato</h2>
       <p>Cuéntanos tipo de unidad, fecha, ruta y nivel de seguridad requerido. Nuestro equipo responde con una propuesta clara y confidencial.</p>
       <div class="contact-item"><div class="ico" aria-hidden="true">📍</div><div><h4>Base Operativa</h4><p>Illinois · Cobertura regional y traslados programados</p></div></div>
       <div class="contact-item"><div class="ico" aria-hidden="true">🕒</div><div><h4>Mesa de Operaciones</h4><p>Atención 24 horas, los 7 días de la semana</p></div></div>
       <div class="contact-item"><div class="ico" aria-hidden="true">🔒</div><div><h4>Confidencialidad</h4><p>Itinerarios y datos de pasajeros bajo reserva</p></div></div>
-      <div class="contact-promise"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Respondemos en menos de 2 horas hábiles.</span></div>
     </div>
-    <form id="quoteForm" class="reveal" novalidate>
-      <div class="form-row">
-        <div class="form-group"><label for="name">Nombre completo *</label><input type="text" id="name" name="name" placeholder="Tu nombre" required autocomplete="name" aria-describedby="nameErr"><span class="error-msg" id="nameErr">Ingresa tu nombre completo.</span></div>
-        <div class="form-group"><label for="company">Empresa / Organización</label><input type="text" id="company" name="company" placeholder="Nombre de la empresa" autocomplete="organization"></div>
-      </div>
-      <div class="form-row">
-        <div class="form-group"><label for="email">Correo electrónico *</label><input type="email" id="email" name="email" placeholder="nombre@empresa.com" required autocomplete="email" aria-describedby="emailErr"><span class="error-msg" id="emailErr">Ingresa un correo válido.</span></div>
-        <div class="form-group"><label for="phone">Teléfono / WhatsApp *</label><input type="tel" id="phone" name="phone" placeholder="+1 (312) 000-0000" required autocomplete="tel" aria-describedby="phoneErr"><span class="error-msg" id="phoneErr">Ingresa un teléfono de contacto.</span></div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="unit">Tipo de unidad</label>
-          <select id="unit" name="unit">
-            <option value="Camioneta SUV Blindada">Camioneta SUV Blindada</option>
-            <option value="Pickup Blindada Ejecutiva">Pickup Blindada Ejecutiva</option>
-            <option value="Van Ejecutiva VIP">Van Ejecutiva VIP</option>
-            <option value="Minibús Corporativo">Minibús Corporativo</option>
-            <option value="Autobús de Flota Corporativa">Autobús de Flota Corporativa</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="plan">Esquema de contratación</label>
-          <select id="plan" name="plan">
-            <option value="Ejecutivo On-Demand">Ejecutivo On-Demand</option>
-            <option value="Contrato Corporativo Mensual" selected>Contrato Corporativo Mensual</option>
-            <option value="Operación Dedicada">Operación Dedicada</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-group">
-        <label for="details">Detalles del servicio</label>
-        <textarea id="details" name="details" maxlength="600" placeholder="Indica origen, destino, horarios aproximados y requerimientos especiales..." aria-describedby="detailsCounter"></textarea>
-        <div class="char-counter" id="detailsCounter">0 / 600</div>
-      </div>
-      <button type="submit" class="btn btn-primary">Enviar Solicitud de Cotización</button>
-      <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
-    </form>
+    <div class="contact-info">
+      <span class="section-tag">Solicitar</span>
+      <h2>Cotización Inmediata</h2>
+      <p>Escríbenos por WhatsApp y recibe respuesta en menos de 2 horas hábiles.</p>
+      <a href="https://wa.me/15550000000?text=Hola%2C%20deseo%20informaci%C3%B3n%20sobre%20Illinois%20Prime%20Transport%20LLC." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:20px">Contactar por WhatsApp</a>
+    </div>
   </div>
 </section>
 
@@ -757,72 +503,16 @@ footer{background:#01030a;color:rgba(255,255,255,.62);padding:76px 0 28px}
 
 <footer>
   <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#inicio" class="logo" aria-label="Inicio">
-          <div class="logo-mark">
-            <svg viewBox="0 0 48 48" aria-hidden="true">
-              <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" fill="rgba(201,162,39,0.12)" stroke="#c9a227" stroke-width="2.4" stroke-linejoin="round"/>
-              <text x="24" y="31" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="900" font-size="16" fill="#e2c14a">IP</text>
-            </svg>
-          </div>
-          <div class="logo-text"><strong>Illinois <span>Prime</span></strong><small>Transport LLC</small></div>
-        </a>
-        <p>Transporte blindado, movilidad corporativa y logística con estándares de puntualidad y discreción.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Navegación</h4>
-        <ul>
-          <li><a href="#inicio">Inicio</a></li><li><a href="#catalogo">Catálogo</a></li>
-          <li><a href="#flota">Flota</a></li><li><a href="#servicios">Servicios</a></li>
-          <li><a href="#contratos">Contratos</a></li><li><a href="#faq">FAQ</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Flota</h4>
-        <ul>
-          <li><a href="#catalogo">SUV Blindadas</a></li><li><a href="#catalogo">Pickups Blindadas</a></li>
-          <li><a href="#catalogo">Vans y Minibuses</a></li><li><a href="#catalogo">Autobuses</a></li>
-          <li><a href="#flota">Unidades en Operación</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contacto</h4>
-        <ul>
-          <li><a href="#contacto">Cotizar Servicio</a></li>
-          <li><a href="#contratos">Planes Mensuales</a></li>
-          <li><a href="https://wa.me/15550000000" target="_blank" rel="noopener noreferrer">WhatsApp Directo</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Illinois Prime Transport LLC. Todos los derechos reservados.</span>
-      <nav class="footer-legal" aria-label="Legal">
-        <a href="#" rel="nofollow">Aviso de privacidad</a>
-        <a href="#" rel="nofollow">Términos de servicio</a>
-      </nav>
-    </div>
+    © <span id="year"></span> Illinois Prime Transport LLC. Todos los derechos reservados.
   </div>
 </footer>
 
-<a href="https://wa.me/15550000000?text=Hola%2C%20deseo%20informaci%C3%B3n%20sobre%20Illinois%20Prime%20Transport%20LLC." class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.67A13.33 13.33 0 0 0 4.4 22.66L2.67 29.33l6.86-1.8A13.33 13.33 0 1 0 16 2.67zm7.77 18.88c-.33.93-1.9 1.78-2.63 1.89-.67.1-1.52.14-2.46-.16a22.6 22.6 0 0 1-2.23-.82c-3.93-1.7-6.5-5.67-6.7-5.93-.2-.26-1.6-2.13-1.6-4.07 0-1.93 1.01-2.88 1.37-3.27.36-.39.79-.49 1.05-.49.26 0 .52.01.75.02.24.01.57-.09.89.68.33.79 1.12 2.73 1.22 2.93.1.2.17.43.03.69-.13.26-.2.43-.4.66-.2.23-.42.52-.6.7-.2.2-.41.42-.18.82.23.39 1.04 1.71 2.23 2.77 1.53 1.36 2.82 1.78 3.22 1.98.4.2.63.17.86-.1.23-.26.99-1.15 1.25-1.55.26-.39.53-.33.89-.2.36.13 2.3 1.09 2.7 1.28.4.2.66.3.76.46.1.17.1.98-.23 1.91z"/></svg>
-</a>
-
-<button class="back-to-top" id="backToTop" type="button" aria-label="Volver arriba">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7M12 5l7 7M12 5v14"/></svg>
-</button>
-
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
-
 const header = document.getElementById("header");
-const backToTop = document.getElementById("backToTop");
 window.addEventListener("scroll", () => {
   header.classList.toggle("scrolled", window.scrollY > 40);
-  backToTop.classList.toggle("show", window.scrollY > 500);
 }, { passive: true });
-backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
 const hamburger = document.getElementById("hamburger");
 const navLinks = document.getElementById("navLinks");
@@ -837,139 +527,60 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
-const canvas = document.getElementById("heroCanvas");
-const ctx = canvas.getContext("2d");
-const pointer = { x: null, y: null };
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-let particles = [];
-function resizeCanvas() {
-  const rect = canvas.parentElement.getBoundingClientRect();
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const count = Math.min(55, Math.max(24, Math.floor((rect.width * rect.height) / 26000)));
-  particles = Array.from({ length: count }, () => ({ x: Math.random()*rect.width, y: Math.random()*rect.height, vx:(Math.random()-.5)*.45, vy:(Math.random()-.5)*.45, r:Math.random()*1.8+.8 }));
-}
-window.addEventListener("resize", resizeCanvas);
-window.addEventListener("mousemove", (e) => {
-  const rect = canvas.getBoundingClientRect();
-  pointer.x = e.clientX - rect.left; pointer.y = e.clientY - rect.top;
-}, { passive: true });
-resizeCanvas();
-function drawNetwork() {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  ctx.clearRect(0, 0, w, h);
-  for (let i = 0; i < particles.length; i++) {
-    const p = particles[i]; p.x += p.vx; p.y += p.vy;
-    if (p.x < 0 || p.x > w) p.vx *= -1;
-    if (p.y < 0 || p.y > h) p.vy *= -1;
-    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
-    ctx.fillStyle = "rgba(226,193,74,.45)"; ctx.fill();
-    for (let j = i+1; j < particles.length; j++) {
-      const q = particles[j]; const dist = Math.hypot(p.x-q.x, p.y-q.y);
-      if (dist < 135) { ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.strokeStyle = `rgba(201,162,39,${0.14*(1-dist/135)})`; ctx.lineWidth = 1; ctx.stroke(); }
-    }
-    if (pointer.x !== null && pointer.y !== null) {
-      const md = Math.hypot(p.x-pointer.x, p.y-pointer.y);
-      if (md < 160) { ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(pointer.x,pointer.y); ctx.strokeStyle = `rgba(244,220,120,${0.24*(1-md/160)})`; ctx.stroke(); }
-    }
+/* ====== Tilt 3D para la tarjeta del hero ====== */
+(function initHeroCard() {
+  const cardEl = document.getElementById('heroCard');
+  if (!cardEl) return;
+  const maxTilt = 9;
+  let rafId = null;
+  let lastEvent = null;
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced) return;
+
+  function updateTilt(clientX, clientY){
+    const rect = cardEl.getBoundingClientRect();
+    const relX = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    const relY = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+    const rotateY = (relX - 0.5) * (maxTilt * 2);
+    const rotateX = (0.5 - relY) * (maxTilt * 2);
+    cardEl.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+    cardEl.style.setProperty('--mx', `${(relX * 100).toFixed(1)}%`);
+    cardEl.style.setProperty('--my', `${(relY * 100).toFixed(1)}%`);
+    cardEl.classList.add('is-active');
   }
-  if (!reduceMotion) requestAnimationFrame(drawNetwork);
-}
-if (!reduceMotion) drawNetwork();
 
-const track = document.getElementById("catalogTrack");
-const prevBtn = document.getElementById("prevBtn");
-const nextBtn = document.getElementById("nextBtn");
-const cards = Array.from(track.querySelectorAll(".catalog-card"));
-const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
-function visibleCards(){return cards.filter(c=>c.style.display!=="none")}
-function updateNavButtons(){
-  const vis = visibleCards();
-  if (vis.length <= 1) { prevBtn.disabled = true; nextBtn.disabled = true; return; }
-  prevBtn.disabled = track.scrollLeft <= 4;
-  nextBtn.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-}
-prevBtn.addEventListener("click", () => track.scrollBy({ left: -420, behavior: "smooth" }));
-nextBtn.addEventListener("click", () => track.scrollBy({ left: 420, behavior: "smooth" }));
-track.addEventListener("scroll", updateNavButtons, { passive: true });
-window.addEventListener("resize", updateNavButtons);
-filterBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    filterBtns.forEach((b) => { b.classList.remove("active"); b.setAttribute("aria-selected","false"); });
-    btn.classList.add("active"); btn.setAttribute("aria-selected","true");
-    const filter = btn.dataset.filter;
-    cards.forEach((card) => { card.style.display = (filter === "all" || card.dataset.category === filter) ? "" : "none"; });
-    track.scrollTo({ left: 0, behavior: "smooth" });
-    setTimeout(updateNavButtons, 150);
-  });
-});
-updateNavButtons();
-
-const unitSelect = document.getElementById("unit");
-const planSelect = document.getElementById("plan");
-document.querySelectorAll("[data-select-unit]").forEach((el) => el.addEventListener("click", () => { unitSelect.value = el.dataset.selectUnit; }));
-document.querySelectorAll("[data-select-plan]").forEach((el) => el.addEventListener("click", () => { planSelect.value = el.dataset.selectPlan; }));
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-const detailsField = document.getElementById("details");
-const detailsCounter = document.getElementById("detailsCounter");
-detailsField.addEventListener("input", () => { detailsCounter.textContent = `${detailsField.value.length} / 600`; });
-
-const quoteForm = document.getElementById("quoteForm");
-const formMsg = document.getElementById("formMsg");
-function setError(id, hasError) {
-  const input = document.getElementById(id);
-  const group = input.closest(".form-group");
-  if (group) group.classList.toggle("error", hasError);
-}
-["name","email","phone"].forEach((id) => {
-  const el = document.getElementById(id);
-  el.addEventListener("blur", () => {
-    if (id === "email") setError(id, el.value.trim() === "" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value));
-    else setError(id, el.value.trim() === "");
-  });
-  el.addEventListener("input", () => setError(id, false));
-});
-quoteForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const name = document.getElementById("name").value.trim();
-  const company = document.getElementById("company").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const unit = unitSelect.value, plan = planSelect.value, details = detailsField.value.trim();
-  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  const errors = [];
-  if (!name) { setError("name", true); errors.push("name"); }
-  if (!emailOk) { setError("email", true); errors.push("email"); }
-  if (!phone) { setError("phone", true); errors.push("phone"); }
-  if (errors.length) {
-    formMsg.className = "form-msg show";
-    formMsg.style.borderColor = "rgba(248,113,113,.65)";
-    formMsg.style.background = "rgba(248,113,113,.14)";
-    formMsg.style.color = "#fecaca";
-    formMsg.textContent = "Completa correctamente tu nombre, correo y teléfono.";
-    document.getElementById(errors[0]).focus();
-    return;
+  function resetTilt(){
+    cardEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    cardEl.classList.remove('is-active');
+    cardEl.style.willChange = 'auto';
   }
-  const summary = [
-    "Solicitud de cotización — Illinois Prime Transport LLC",
-    `Nombre: ${name}`, company ? `Empresa: ${company}` : null,
-    `Teléfono: ${phone}`, `Correo: ${email}`,
-    `Unidad: ${unit}`, `Esquema: ${plan}`,
-    details ? `Detalles: ${details}` : null
-  ].filter(Boolean).join("\n");
-  const waUrl = `https://wa.me/15550000000?text=${encodeURIComponent(summary)}`;
-  formMsg.className = "form-msg show";
-  formMsg.style.borderColor = "rgba(46,204,113,.65)";
-  formMsg.style.background = "rgba(46,204,113,.14)";
-  formMsg.style.color = "#86efac";
-  formMsg.innerHTML = `Solicitud lista para <strong>${name}</strong> (${unit} · ${plan}).<br><a href="${waUrl}" target="_blank" rel="noopener noreferrer">Enviar resumen ahora por WhatsApp →</a>`;
-});
+
+  cardEl.style.willChange = 'transform';
+
+  cardEl.addEventListener('mousemove', (e) => {
+    lastEvent = e;
+    if (rafId) return;
+    rafId = requestAnimationFrame(() => {
+      if (lastEvent) updateTilt(lastEvent.clientX, lastEvent.clientY);
+      rafId = null;
+    });
+  });
+  cardEl.addEventListener('mouseleave', resetTilt);
+
+  cardEl.addEventListener('touchmove', (e) => {
+    if (e.touches.length > 0) {
+      const t = e.touches[0];
+      lastEvent = { clientX: t.clientX, clientY: t.clientY };
+      if (!rafId) {
+        rafId = requestAnimationFrame(() => {
+          if (lastEvent) updateTilt(lastEvent.clientX, lastEvent.clientY);
+          rafId = null;
+        });
+      }
+    }
+  }, { passive: true });
+  cardEl.addEventListener('touchend', resetTilt);
+})();
 </script>
 </body>
 </html>
